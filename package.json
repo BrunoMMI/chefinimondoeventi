@@ -1,0 +1,9 @@
+{
+  "name": "che-finimondo-eventi-coming-soon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coming Soon page di Che Finimondo Eventi (sito statico)",
+  "scripts": {
+    "dev": "python -m http.server 5173"
+  }
+}
